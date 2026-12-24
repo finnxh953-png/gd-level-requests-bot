@@ -1,0 +1,36 @@
+{
+    "geode": "6.0.0",
+    "gd": { "win": "2.2091", "android": "2.2091", "mac": "2.2091", "ios": "2.2091" },
+    "id": "finxgd.chat-levels",
+    "name": "Chat Levels",
+    "version": "v1.0.0",
+    "developer": "FinXGD",
+    "description": "Queues level IDs from your YouTube live chat so you can play them without copying.",
+    "settings": {
+        "api-key": {
+            "type": "string",
+            "name": "YouTube API Key",
+            "description": "YouTube Data API v3 key. Never show this on stream!",
+            "default": ""
+        },
+        "stream-link": {
+            "type": "string",
+            "name": "Livestream Link",
+            "description": "Link of the stream that is live right now.",
+            "default": ""
+        },
+        "poll-seconds": {
+            "type": "int",
+            "name": "Check chat every (seconds)",
+            "description": "Higher uses less of your daily quota.",
+            "default": 10,
+            "min": 5,
+            "max": 60
+        },
+        "require-command": {
+            "type": "bool",
+            "name": "Only accept !lvl messages",
+            "default": false
+        }
+    }
+}
